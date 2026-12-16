@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-15 04:41:36",
- "date": "2026-12-15",
+ "generated_at": "2026-12-16 03:33:45",
+ "date": "2026-12-16",
  "sentiment": {
-  "score": 21.8,
+  "score": 24.8,
   "state": "极端恐慌",
   "components": [
    {
     "name": "两市成交量分位",
-    "raw": "61410 万手",
-    "score": 6,
+    "raw": "59165 万手",
+    "score": 4,
     "weight": 0.3,
     "has_history": true
    },
    {
     "name": "涨停/跌停比",
-    "raw": "涨停 34 / 跌停 36",
-    "score": 49,
+    "raw": "涨停 33 / 跌停 30",
+    "score": 52,
     "weight": 0.25,
     "has_history": false
    },
    {
     "name": "上涨家数占比",
-    "raw": "1533 涨 / 3911 跌（27.5%）",
-    "score": 27,
+    "raw": "2273 涨 / 3118 跌（40.8%）",
+    "score": 41,
     "weight": 0.2,
     "has_history": false
    },
    {
     "name": "沪深300 偏离 200 日线",
-    "raw": "-12.29%",
+    "raw": "-11.79%",
     "score": 0,
     "weight": 0.15,
     "has_history": true
    },
    {
     "name": "换手率 >5% 个股占比",
-    "raw": "6.6%",
-    "score": 22,
+    "raw": "7.0%",
+    "score": 23,
     "weight": 0.1,
     "has_history": false
    }
@@ -47,43 +47,43 @@
   "trend_factor": 0.6,
   "band": "MA200 下方 8~15%",
   "final": 60,
-  "current": 96.0
+  "current": 96.1
  },
  "market": {
-  "total": 5577,
-  "up": 1533,
-  "down": 3911,
-  "flat": 133,
-  "limit_up": 34,
-  "limit_down": 36,
-  "amount_yi": 8444.0,
+  "total": 5575,
+  "up": 2273,
+  "down": 3118,
+  "flat": 184,
+  "limit_up": 33,
+  "limit_down": 30,
+  "amount_yi": 9089.0,
   "turnover_median": 0.91,
-  "pct_median": -0.81
+  "pct_median": -0.26
  },
  "indices": [
   {
    "name": "沪深300",
-   "close": 3983.97,
-   "pct": -0.36,
-   "dev": -12.29
+   "close": 4003.67,
+   "pct": 0.31,
+   "dev": -11.79
   },
   {
    "name": "上证指数",
-   "close": 3626.56,
-   "pct": -0.17,
-   "dev": -7.4
+   "close": 3632.17,
+   "pct": 0.13,
+   "dev": -7.2
   },
   {
    "name": "中证500",
-   "close": 6531.73,
-   "pct": 0.14,
-   "dev": -15.54
+   "close": 6612.3,
+   "pct": 0.85,
+   "dev": -14.4
   },
   {
    "name": "中证1000",
-   "close": 6153.79,
-   "pct": -0.32,
-   "dev": -19.21
+   "close": 6234.41,
+   "pct": 0.63,
+   "dev": -18.04
   }
  ],
  "funnel": [
@@ -93,117 +93,117 @@
   },
   {
    "step": "剔除停牌/无成交",
-   "count": 5577
+   "count": 5575
   },
   {
    "step": "剔除 ST",
-   "count": 5384
+   "count": 5382
   },
   {
    "step": "仅沪深（剔北交所）",
-   "count": 5028
+   "count": 5026
   },
   {
    "step": "日成交额 ≥ 5000 万",
-   "count": 2676
+   "count": 2661
   }
  ],
  "pool_sample": [
   {
-   "code": "601628",
-   "name": "中国人寿",
-   "price": 34.92,
-   "pct": -1.38,
-   "turnover": 0.04,
-   "amount_yi": 3.02
-  },
-  {
    "code": "601857",
    "name": "中国石油",
-   "price": 12.05,
-   "pct": 1.26,
-   "turnover": 0.05,
-   "amount_yi": 8.78
-  },
-  {
-   "code": "601288",
-   "name": "农业银行",
-   "price": 7.37,
-   "pct": -0.27,
-   "turnover": 0.05,
-   "amount_yi": 11.0
-  },
-  {
-   "code": "601998",
-   "name": "中信银行",
-   "price": 9.19,
-   "pct": 0.55,
-   "turnover": 0.05,
-   "amount_yi": 1.92
-  },
-  {
-   "code": "601988",
-   "name": "中国银行",
-   "price": 6.86,
-   "pct": -0.15,
-   "turnover": 0.06,
-   "amount_yi": 8.85
-  },
-  {
-   "code": "601398",
-   "name": "工商银行",
-   "price": 8.76,
-   "pct": -0.23,
-   "turnover": 0.06,
-   "amount_yi": 15.06
-  },
-  {
-   "code": "002736",
-   "name": "国信证券",
-   "price": 8.96,
-   "pct": -1.1,
-   "turnover": 0.07,
-   "amount_yi": 0.68
-  },
-  {
-   "code": "601066",
-   "name": "中信建投",
-   "price": 21.21,
-   "pct": -1.12,
-   "turnover": 0.08,
-   "amount_yi": 1.06
-  },
-  {
-   "code": "601319",
-   "name": "中国人保",
-   "price": 7.14,
-   "pct": -1.25,
-   "turnover": 0.08,
-   "amount_yi": 1.98
+   "price": 12.01,
+   "pct": -0.66,
+   "turnover": 0.02,
+   "amount_yi": 4.26
   },
   {
    "code": "601728",
    "name": "中国电信",
-   "price": 6.95,
-   "pct": 0.43,
-   "turnover": 0.08,
-   "amount_yi": 4.21
+   "price": 6.89,
+   "pct": -0.43,
+   "turnover": 0.04,
+   "amount_yi": 2.01
+  },
+  {
+   "code": "601288",
+   "name": "农业银行",
+   "price": 7.33,
+   "pct": 0.14,
+   "turnover": 0.04,
+   "amount_yi": 10.42
+  },
+  {
+   "code": "601066",
+   "name": "中信建投",
+   "price": 21.3,
+   "pct": -0.05,
+   "turnover": 0.05,
+   "amount_yi": 0.64
+  },
+  {
+   "code": "601628",
+   "name": "中国人寿",
+   "price": 34.29,
+   "pct": -0.61,
+   "turnover": 0.05,
+   "amount_yi": 3.33
+  },
+  {
+   "code": "601988",
+   "name": "中国银行",
+   "price": 6.82,
+   "pct": -0.15,
+   "turnover": 0.05,
+   "amount_yi": 7.65
+  },
+  {
+   "code": "601998",
+   "name": "中信银行",
+   "price": 9.17,
+   "pct": 0.44,
+   "turnover": 0.05,
+   "amount_yi": 2.02
+  },
+  {
+   "code": "600000",
+   "name": "浦发银行",
+   "price": 10.34,
+   "pct": 0.19,
+   "turnover": 0.06,
+   "amount_yi": 2.01
+  },
+  {
+   "code": "600025",
+   "name": "华能水电",
+   "price": 11.7,
+   "pct": -0.43,
+   "turnover": 0.06,
+   "amount_yi": 1.36
+  },
+  {
+   "code": "601398",
+   "name": "工商银行",
+   "price": 8.71,
+   "pct": 0.23,
+   "turnover": 0.07,
+   "amount_yi": 15.44
   },
   {
    "code": "600028",
    "name": "中国石化",
-   "price": 5.71,
-   "pct": -0.35,
+   "price": 5.64,
+   "pct": -0.7,
    "turnover": 0.08,
-   "amount_yi": 4.33
+   "amount_yi": 4.36
   },
   {
-   "code": "600236",
-   "name": "桂冠电力",
-   "price": 9.81,
-   "pct": -0.1,
-   "turnover": 0.09,
-   "amount_yi": 0.68
+   "code": "600018",
+   "name": "上港集团",
+   "price": 5.97,
+   "pct": -0.33,
+   "turnover": 0.08,
+   "amount_yi": 1.15
   }
  ],
  "holdings": {
@@ -212,13 +212,13 @@
     "name": "牧原股份",
     "code": "002714",
     "shares": 2900,
-    "price": 44.04,
+    "price": 43.64,
     "cost": 39.701,
-    "value": 127716.0,
-    "pnl": 12583.1,
-    "pnl_pct": 10.93,
+    "value": 126556.0,
+    "pnl": 11423.1,
+    "pnl_pct": 9.92,
     "matched": true,
-    "weight": 24.29
+    "weight": 23.98
    },
    {
     "name": "华夏证券",
@@ -230,163 +230,163 @@
     "pnl": -31412.92,
     "pnl_pct": -33.48,
     "matched": false,
-    "weight": 11.87
-   },
-   {
-    "name": "中国中免",
-    "code": "601888",
-    "shares": 1100,
-    "price": 53.23,
-    "cost": 56.816,
-    "value": 58553.0,
-    "pnl": -3944.6,
-    "pnl_pct": -6.31,
-    "matched": true,
-    "weight": 11.14
+    "weight": 11.83
    },
    {
     "name": "恒瑞医药",
     "code": "600276",
     "shares": 1200,
-    "price": 48.65,
+    "price": 47.7,
     "cost": 38.93,
-    "value": 58380.0,
-    "pnl": 11664.0,
-    "pnl_pct": 24.97,
+    "value": 57240.0,
+    "pnl": 10524.0,
+    "pnl_pct": 22.53,
     "matched": true,
-    "weight": 11.1
+    "weight": 10.85
+   },
+   {
+    "name": "中国中免",
+    "code": "601888",
+    "shares": 1100,
+    "price": 51.9,
+    "cost": 56.816,
+    "value": 57090.0,
+    "pnl": -5407.6,
+    "pnl_pct": -8.65,
+    "matched": true,
+    "weight": 10.82
    },
    {
     "name": "中际旭创",
     "code": "300308",
     "shares": 100,
-    "price": 414.3,
+    "price": 442.17,
     "cost": 662.119,
-    "value": 41430.0,
-    "pnl": -24781.9,
-    "pnl_pct": -37.43,
+    "value": 44217.0,
+    "pnl": -21994.9,
+    "pnl_pct": -33.22,
     "matched": true,
-    "weight": 7.88
+    "weight": 8.38
    },
    {
     "name": "药明康德",
     "code": "603259",
     "shares": 200,
-    "price": 146.56,
+    "price": 149.36,
     "cost": 177.703,
-    "value": 29312.0,
-    "pnl": -6228.6,
-    "pnl_pct": -17.53,
+    "value": 29872.0,
+    "pnl": -5668.6,
+    "pnl_pct": -15.95,
     "matched": true,
-    "weight": 5.57
+    "weight": 5.66
    },
    {
     "name": "中国船舶",
     "code": "600150",
     "shares": 800,
-    "price": 36.13,
+    "price": 35.96,
     "cost": 24.381,
-    "value": 28904.0,
-    "pnl": 9399.2,
-    "pnl_pct": 48.19,
+    "value": 28768.0,
+    "pnl": 9263.2,
+    "pnl_pct": 47.49,
     "matched": true,
-    "weight": 5.5
+    "weight": 5.45
    },
    {
     "name": "兆易创新",
     "code": "603986",
     "shares": 100,
-    "price": 217.6,
+    "price": 223.81,
     "cost": 439.84,
-    "value": 21760.0,
-    "pnl": -22224.0,
-    "pnl_pct": -50.53,
+    "value": 22381.0,
+    "pnl": -21603.0,
+    "pnl_pct": -49.12,
     "matched": true,
-    "weight": 4.14
+    "weight": 4.24
    },
    {
     "name": "指南针",
     "code": "300803",
     "shares": 435,
-    "price": 44.12,
+    "price": 44.54,
     "cost": 58.122,
-    "value": 19192.2,
-    "pnl": -6090.87,
-    "pnl_pct": -24.09,
+    "value": 19374.9,
+    "pnl": -5908.17,
+    "pnl_pct": -23.37,
     "matched": true,
-    "weight": 3.65
+    "weight": 3.67
    },
    {
     "name": "天岳先进",
     "code": "688234",
     "shares": 200,
-    "price": 79.75,
+    "price": 83.96,
     "cost": 119.815,
-    "value": 15950.0,
-    "pnl": -8013.0,
-    "pnl_pct": -33.44,
+    "value": 16792.0,
+    "pnl": -7171.0,
+    "pnl_pct": -29.93,
     "matched": true,
-    "weight": 3.03
+    "weight": 3.18
    },
    {
     "name": "长江证券",
     "code": "000783",
     "shares": 2200,
-    "price": 6.65,
+    "price": 6.69,
     "cost": 8.909,
-    "value": 14630.0,
-    "pnl": -4969.8,
-    "pnl_pct": -25.36,
+    "value": 14718.0,
+    "pnl": -4881.8,
+    "pnl_pct": -24.91,
     "matched": true,
-    "weight": 2.78
-   },
-   {
-    "name": "中航沈飞",
-    "code": "600760",
-    "shares": 300,
-    "price": 42.6,
-    "cost": 46.457,
-    "value": 12780.0,
-    "pnl": -1157.1,
-    "pnl_pct": -8.3,
-    "matched": true,
-    "weight": 2.43
+    "weight": 2.79
    },
    {
     "name": "胜宏科技",
     "code": "300476",
     "shares": 100,
-    "price": 126.86,
+    "price": 130.38,
     "cost": 278.77,
-    "value": 12686.0,
-    "pnl": -15191.0,
-    "pnl_pct": -54.49,
+    "value": 13038.0,
+    "pnl": -14839.0,
+    "pnl_pct": -53.23,
     "matched": true,
-    "weight": 2.41
+    "weight": 2.47
+   },
+   {
+    "name": "中航沈飞",
+    "code": "600760",
+    "shares": 300,
+    "price": 41.91,
+    "cost": 46.457,
+    "value": 12573.0,
+    "pnl": -1364.1,
+    "pnl_pct": -9.79,
+    "matched": true,
+    "weight": 2.38
    },
    {
     "name": "易点天下",
     "code": "301171",
     "shares": 400,
-    "price": 28.64,
+    "price": 29.65,
     "cost": 36.873,
-    "value": 11456.0,
-    "pnl": -3293.2,
-    "pnl_pct": -22.33,
+    "value": 11860.0,
+    "pnl": -2889.2,
+    "pnl_pct": -19.59,
     "matched": true,
-    "weight": 2.18
+    "weight": 2.25
    },
    {
     "name": "天赐材料",
     "code": "002709",
     "shares": 300,
-    "price": 24.08,
+    "price": 24.81,
     "cost": 33.907,
-    "value": 7224.0,
-    "pnl": -2948.1,
-    "pnl_pct": -28.98,
+    "value": 7443.0,
+    "pnl": -2729.1,
+    "pnl_pct": -26.83,
     "matched": true,
-    "weight": 1.37
+    "weight": 1.41
    },
    {
     "name": "金融科技",
@@ -414,13 +414,13 @@
    }
   ],
   "summary": {
-   "total_value": 525836.2,
+   "total_value": 527785.9,
    "total_cost": 633123.19,
-   "total_pnl": -107286.99,
-   "total_pnl_pct": -16.95,
+   "total_pnl": -105337.29,
+   "total_pnl_pct": -16.64,
    "cash": 21642.52,
-   "equity": 547478.72,
-   "position_ratio": 96.0
+   "equity": 549428.42,
+   "position_ratio": 96.1
   }
  },
  "backtest": {
